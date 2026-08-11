@@ -39,5 +39,5 @@ AGAR DAPAT MENGGUNAKAN CISCO PACKET TRACER.
 ![Mumu](13.png)
 ## 15. 
 ![Mumu](15.png)
-## 16. 
+## 16. Di ping di server ke 5 Clinet 
 ![Mumu](16.png)
