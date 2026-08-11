@@ -41,3 +41,5 @@ AGAR DAPAT MENGGUNAKAN CISCO PACKET TRACER.
 ![Mumu](14.png)
 ## 15. 
 ![Mumu](15.png)
+## 16. 
+![Mumu](16.png)
